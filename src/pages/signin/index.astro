@@ -1,0 +1,26 @@
+---
+import Text from "@/components/atoms/Text"
+import Container from "@/components/atoms/Container"
+import Form from "@/components/atoms/Form"
+import Input from "@/components/atoms/Input"
+import Layout from "@/layouts/Layout.astro"
+import { Button } from "@/components/atoms/Button"
+---
+
+<Layout>
+    <Container screencenter>
+        <div class="mb-8 flex flex-col items-center">
+            <Text size="2xl" weight="medium">UniAuth</Text>
+            <Text size="sm" weight="normal"
+                >Sign in to continue login with <span class="text-primary"
+                    >UniAuth : Business Portal</span
+                ></Text
+            >
+        </div>
+        <Form className="flex flex-col gap-4">
+            <Input variant="primary" name="email" placeholder="Email" />
+            <Input variant="primary" name="password" placeholder="Password" />
+            <Button>Submit</Button>
+        </Form>
+    </Container>
+</Layout>
