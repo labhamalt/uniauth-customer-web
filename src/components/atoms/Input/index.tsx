@@ -9,7 +9,7 @@ type InputProps = VariantProps<typeof inputVariants> & InputHTMLAttributes<HTMLI
 
 const Input: FC<InputProps> = ({...props}) => {
   return (
-    <div className=''>
+    <div className='w-full'>
       <input {...props} className={inputVariants({className: props.className, variant: props.variant})}/>
     </div>
   )

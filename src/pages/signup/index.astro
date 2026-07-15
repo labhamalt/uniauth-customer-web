@@ -1,0 +1,31 @@
+---
+import Text from "@/components/atoms/Text"
+import Container from "@/components/atoms/Container"
+import Form from "@/components/atoms/Form"
+import Input from "@/components/atoms/Input"
+import Layout from "@/layouts/Layout.astro"
+import Button from "@/components/atoms/Button"
+import Icon from "@/components/atoms/Icon"
+---
+
+<Layout>
+    <Container variant="screencenter" className="flex flex-col items-center">
+        <Text size="3xl" className="mb-2" weight="medium">UniAuth</Text>
+        <Text size="sm" className="mb-4" weight="light"
+            >Sign in to get access to thousands of apps.</Text
+        >
+        <Form className="flex flex-col gap-4 w-full">
+            <Input variant="primary" name="email" placeholder="Email" />
+            <Input variant="primary" name="password" placeholder="Password" />
+            <Button rounded="full">Submit</Button>
+        </Form>
+        <div class="flex justify-between w-full mt-2">
+            <a href="/help-center" class="text-primary flex gap-1 items-center"
+                >Help Center <Icon name="question" /></a
+            >
+            <a href="signin" class="text-primary flex gap-1 items-center"
+                >Sign In <Icon name="arrow-right" /></a
+            >
+        </div>
+    </Container>
+</Layout>
