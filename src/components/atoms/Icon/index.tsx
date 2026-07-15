@@ -1,4 +1,4 @@
-import {ArrowRightIcon, QuestionIcon} from '@phosphor-icons/react';
+import {ArrowRightIcon, QuestionIcon, type IconProps as PhosphorIconProps} from '@phosphor-icons/react';
 import type { FC } from 'react';
 
 const icons = {
@@ -6,13 +6,13 @@ const icons = {
   "arrow-right": ArrowRightIcon
 }
 
-type IconProps = {
+type IconProps = PhosphorIconProps & {
   name: keyof typeof icons;
 }
 
-const Icon: FC<IconProps> = ({name}) => {
+const Icon: FC<IconProps> = ({name, ...props}) => {
   const IconComponent = icons[name];
-  return <IconComponent />
+  return <IconComponent {...props}/>
 }
 
 export default Icon

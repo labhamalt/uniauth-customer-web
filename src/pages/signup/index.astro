@@ -9,12 +9,27 @@ import Icon from "@/components/atoms/Icon"
 ---
 
 <Layout>
-    <Container variant="screencenter" className="flex flex-col items-center">
+    <Container
+        variant="screencenter"
+        className="flex flex-col items-center max-w-sm"
+    >
         <Text size="3xl" className="mb-2" weight="medium">UniAuth</Text>
         <Text size="sm" className="mb-4" weight="light"
             >Sign in to get access to thousands of apps.</Text
         >
         <Form className="flex flex-col gap-4 w-full">
+            <div class="flex gap-4">
+                <Input
+                    variant="primary"
+                    name="first-name"
+                    placeholder="First Name"
+                />
+                <Input
+                    variant="primary"
+                    name="last-name"
+                    placeholder="Last Name"
+                />
+            </div>
             <Input variant="primary" name="email" placeholder="Email" />
             <Input variant="primary" name="password" placeholder="Password" />
             <Button rounded="full">Submit</Button>

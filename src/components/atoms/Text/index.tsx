@@ -1,4 +1,4 @@
-import { type VariantProps } from "class-variance-authority";
+import { cx, type VariantProps } from "class-variance-authority";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { textVariants } from "./text.cva";
 import { twMerge } from "tailwind-merge";
@@ -20,7 +20,7 @@ const Text = <T extends TextElement = 'p'>({
   const Component = as || 'p';
 
   return (
-    <Component className={twMerge(textVariants({...props, className}))}>
+    <Component className={twMerge(cx(textVariants({...props, className})))}>
       {children}
     </Component>
   );

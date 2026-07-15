@@ -1,0 +1,57 @@
+---
+import Text from "@/components/atoms/Text"
+import Container from "@/components/atoms/Container"
+import List from "@/components/atoms/List"
+import { ListItem } from "@/components/atoms/List"
+import Layout from "@/layouts/Layout.astro"
+import Icon from "@/components/atoms/Icon"
+---
+
+<Layout>
+    <Container
+        variant="screencenter"
+        className="flex flex-col items-center max-w-sm"
+    >
+        <Text size="3xl" className="mb-2" weight="medium">UniAuth</Text>
+        <Text size="sm" className="mb-4" weight="light"
+            ><span class="text-primary font-medium"
+                >UniAuth : Business Portal
+            </span>is requesting you to these permissions</Text
+        >
+        <List>
+            <ListItem>
+                <div class="flex gap-4 items-center">
+                    <Icon name="question" size={32} />
+                    <div>
+                        <Text weight="medium">Profile Information</Text>
+                        <Text weight="light" size="sm"
+                            >Your email, name, age, date of birth.</Text
+                        >
+                    </div>
+                </div>
+            </ListItem>
+            <ListItem>
+                <div class="flex gap-4 items-center">
+                    <Icon name="question" size={32} />
+                    <div>
+                        <Text weight="medium">Address & Geolocation</Text>
+                        <Text weight="light" size="sm"
+                            >Addresses, Coordinates, Live Coordinates</Text
+                        >
+                    </div>
+                </div>
+            </ListItem>
+            <ListItem>
+                <div class="flex gap-4 items-center">
+                    <Icon name="question" size={32} />
+                    <div>
+                        <Text weight="medium">YouTube Music Activity</Text>
+                        <Text weight="light" size="sm"
+                            >Activity you shared through the app on our platform</Text
+                        >
+                    </div>
+                </div>
+            </ListItem>
+        </List>
+    </Container>
+</Layout>
