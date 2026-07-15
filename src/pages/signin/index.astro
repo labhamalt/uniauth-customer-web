@@ -4,23 +4,25 @@ import Container from "@/components/atoms/Container"
 import Form from "@/components/atoms/Form"
 import Input from "@/components/atoms/Input"
 import Layout from "@/layouts/Layout.astro"
-import { Button } from "@/components/atoms/Button"
+import Button from "@/components/atoms/Button"
+import Icon from "@/components/atoms/Icon"
 ---
 
 <Layout>
-    <Container screencenter>
-        <div class="mb-8 flex flex-col items-center">
-            <Text size="2xl" weight="medium">UniAuth</Text>
-            <Text size="sm" weight="normal"
-                >Sign in to continue login with <span class="text-primary"
-                    >UniAuth : Business Portal</span
-                ></Text
-            >
-        </div>
+    <Container variant="screencenter" className="flex flex-col items-center">
+        <Text size="3xl" className="mb-4" weight="medium">UniAuth</Text>
         <Form className="flex flex-col gap-4">
             <Input variant="primary" name="email" placeholder="Email" />
             <Input variant="primary" name="password" placeholder="Password" />
-            <Button>Submit</Button>
+            <Button rounded="full">Submit</Button>
         </Form>
+        <div class="flex justify-between w-full mt-2">
+            <a href="/help-center" class="text-primary flex gap-1 items-center"
+                >Help Center <Icon name="question" /></a
+            >
+            <a href="/help-center" class="text-primary flex gap-1 items-center"
+                >Sign Up <Icon name="arrow-right" /></a
+            >
+        </div>
     </Container>
 </Layout>
