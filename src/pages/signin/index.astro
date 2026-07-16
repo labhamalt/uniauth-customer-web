@@ -5,7 +5,7 @@ import Form from "@/components/atoms/Form"
 import Input from "@/components/atoms/Input"
 import Layout from "@/layouts/Layout.astro"
 import Button from "@/components/atoms/Button"
-import Icon from "@/components/atoms/Icon"
+import { ArrowRightIcon, QuestionIcon } from "@phosphor-icons/react"
 ---
 
 <Layout>
@@ -21,10 +21,10 @@ import Icon from "@/components/atoms/Icon"
         </Form>
         <div class="flex justify-between w-full mt-2">
             <a href="/help-center" class="text-primary flex gap-1 items-center"
-                >Help Center <Icon name="question" /></a
+                >Help Center <QuestionIcon /></a
             >
             <a href="/signup" class="text-primary flex gap-1 items-center"
-                >Sign Up <Icon name="arrow-right" /></a
+                >Sign Up <ArrowRightIcon /></a
             >
         </div>
     </Container>

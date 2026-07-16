@@ -11,15 +11,15 @@ type ListItemProps = {
 
 const List: FC<ListProps> = ({children}) => {
   return (
-    <div className="list flex flex-col gap-2 w-full">
+    <ul className="list flex flex-col gap-2 w-full">
       {children}
-    </div>
+    </ul>
   )
 }
 
 export const ListItem: FC<ListItemProps> = ({children}) => {
   return (
-    <>{children}</>
+    <li>{children}</li>
   )
 }
 
