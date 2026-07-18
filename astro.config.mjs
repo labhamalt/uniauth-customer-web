@@ -1,4 +1,4 @@
-import { defineConfig } from 'astro/config';
+import { defineConfig, sessionDrivers } from 'astro/config';
 import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 
@@ -13,9 +13,9 @@ export default defineConfig({
   },
 
   output: 'server',
-  session: {
-    driver: 'memory'
-  },
+  driver: sessionDrivers.redis({
+    url: 'redis://127.0.0.1:6379'
+  }),
   adapter: node({
     mode: 'standalone'
   })

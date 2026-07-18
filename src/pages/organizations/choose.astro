@@ -1,0 +1,22 @@
+---
+import Layout from "@/layouts/Layout.astro"
+import Text from "@/components/atoms/Text"
+import Button from "@/components/atoms/Button"
+import OrganizationCard from "@/components/molecules/OrganizationCard"
+---
+
+<Layout>
+    <form>
+        <div class="flex justify-between mt-4 mx-6">
+            <Text size="3xl" weight="medium">Select Default Organization</Text>
+            <Button className="w-48">Next</Button>
+        </div>
+
+        <div class="flex gap-4 mt-6 mx-6">
+            <OrganizationCard />
+            <OrganizationCard />
+            <OrganizationCard />
+            <OrganizationCard />
+        </div>
+    </form>
+</Layout>
