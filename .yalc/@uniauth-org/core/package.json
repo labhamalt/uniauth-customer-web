@@ -1,0 +1,35 @@
+{
+  "name": "@uniauth-org/core",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "UniAuth users sdk",
+  "author": "Labham Jain <business.coding.labham@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/author/library#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/author/library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/author/library/issues"
+  },
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown && yalc publish",
+    "dev": "tsdown --watch --onSuccess \"yalc push --link --yarn --no-scripts\"",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "release": "bumpp"
+  },
+  "dependencies": {
+    "ky": "^2.0.2",
+    "nanostores": "^1.4.1"
+  },
+  "yalcSig": "57f602aa61722c89a66abeac6942eed4"
+}

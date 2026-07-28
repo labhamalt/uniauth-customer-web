@@ -1,0 +1,9 @@
+{
+  "version": "v1",
+  "packages": {
+    "@uniauth-org/core": {
+      "signature": "57f602aa61722c89a66abeac6942eed4",
+      "link": true
+    }
+  }
+}
