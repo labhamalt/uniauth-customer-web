@@ -6,9 +6,9 @@ import { twMerge } from 'tailwind-merge';
 export type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & VariantProps<typeof buttonVariants> & {
 }
 
-const Button: FC<ButtonProps> = ({className, children, ...props}) => {
+const Button: FC<ButtonProps> = ({className, children, onClick, ...props}) => {
   return (
-    <button className={twMerge(cx(buttonVariants(props), className))}>
+    <button className={twMerge(cx(buttonVariants(props), className))} onClick={onClick}>
       {children}
     </button>
   )
