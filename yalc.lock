@@ -2,7 +2,7 @@
   "version": "v1",
   "packages": {
     "@uniauth-org/core": {
-      "signature": "3a34cf99d43312e0e06f549f989764fb",
+      "signature": "94a46748e14bab3b1349d9dd579b873d",
       "link": true
     }
   }

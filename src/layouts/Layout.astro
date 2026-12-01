@@ -1,8 +1,11 @@
 ---
 import "../styles/global.css"
-// import uniauth from "@uniauth-org/core"
 
-// const isUserAuthenticated = uniauth.auth.isAuthenticated()
+type AstroProps = {
+    title?: string
+}
+
+const { title } = Astro.props as AstroProps
 ---
 
 <!doctype html>
@@ -10,7 +13,7 @@ import "../styles/global.css"
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title></title>
+        <title>{title}</title>
     </head>
     <body class="min-h-screen bg-white text-neutral-900">
         <slot />
